@@ -30,7 +30,7 @@ minimumReleaseAge: 1440
 minimumReleaseAgeExclude: []
 
 packages:
-  - artifacts/*
+  - app/*
   - lib/*
   - lib/integrations/*
   - scripts
