@@ -1,0 +1,296 @@
+I want you to build a premium, modern, world-class software engineer portfolio website using Next.js 15 (App Router), TypeScript, Tailwind CSS, Framer Motion, and shadcn/ui.
+
+This portfolio should not look like a template. It should feel like the personal website of a software engineer who is passionate about learning, building impactful products, and solving real-world problems.
+
+Design Requirements:
+- Elegant and minimal
+- Premium luxury aesthetic
+- Smooth animations
+- Glassmorphism where appropriate
+- Soft gradients
+- Rounded components
+- Excellent spacing and typography
+- Fully responsive
+- Fast loading
+- Accessible
+- Dark mode by default with optional light mode
+- Professional color palette using black, white, charcoal, subtle gold accents (#C9A227), and muted gray.
+
+Typography:
+- Modern fonts like Geist, Inter or Satoshi
+- Clean hierarchy
+- Large hero heading
+
+Navigation:
+- Sticky navbar
+- Smooth scrolling
+- Animated active section indicator
+
+Sections:
+
+1. Hero Section
+Large introduction with a professional photo placeholder.
+
+Headline:
+"Hi, I'm Alistar Gift."
+
+Subheadline:
+"Aspiring Software Engineer building scalable web applications with JavaScript, Next.js, Express.js, Prisma and PostgreSQL."
+
+Short introduction explaining that I am passionate about software engineering, learning deeply, solving meaningful problems, and continuously improving.
+
+Buttons:
+- View Projects
+- Download Resume
+- Contact Me
+
+Animated background with subtle floating particles.
+
+------------------------------------------------
+
+2. About Me
+
+A storytelling section rather than a simple biography.
+
+Explain:
+
+- I believe software engineering is more than writing code.
+- I enjoy understanding how technologies work under the hood.
+- I'm currently mastering JavaScript, Next.js, Express.js, Prisma and PostgreSQL.
+- I'm documenting my learning journey and continuously improving.
+- My long-term goal is to become a world-class software engineer building products that make meaningful impact.
+
+Include a timeline of my learning journey.
+
+------------------------------------------------
+
+3. Skills
+
+Display beautiful animated skill cards.
+
+Frontend
+- HTML
+- CSS
+- JavaScript
+- TypeScript
+- React
+- Next.js
+- Tailwind CSS
+
+Backend
+- Node.js
+- Express.js
+- Prisma
+- PostgreSQL
+
+Tools
+- Git
+- GitHub
+- VS Code
+- Vercel
+- Postman
+
+Soft Skills
+- Problem Solving
+- Communication
+- Continuous Learning
+- Teamwork
+
+------------------------------------------------
+
+4. Featured Projects
+
+Beautiful project cards with screenshots.
+
+Each card should include:
+- Image
+- Description
+- Technologies
+- GitHub button
+- Live Demo button
+
+Projects include:
+
+1. MedWay
+An AI-powered medical search engine that helps users retrieve trusted medical information quickly.
+
+Tech:
+Next.js
+TypeScript
+Tailwind CSS
+
+2. Car Fault Diagnosis App
+
+AI-powered mobile application that identifies vehicle faults using dashboard warning lights and engine sound analysis.
+
+Tech:
+Flutter
+Firebase
+TensorFlow
+
+3. Lost Document Recovery Platform
+
+Platform connecting people who lose important documents with those who find them.
+
+Tech:
+Next.js
+Express.js
+PostgreSQL
+
+Leave placeholders so I can add more projects later.
+
+------------------------------------------------
+
+5. Experience
+
+Timeline layout.
+
+Include:
+Internships
+Personal Projects
+Leadership
+Volunteer Experience
+
+------------------------------------------------
+
+6. Education
+
+University information
+
+Relevant coursework
+
+Certifications placeholder
+
+------------------------------------------------
+
+7. Learning Journey
+
+This is a unique section.
+
+Show current roadmap:
+
+✔ JavaScript Deep Dive
+✔ Execution Context
+✔ Closures
+✔ Node.js
+✔ Express.js
+✔ Next.js
+⬜ System Design
+⬜ Docker
+⬜ Kubernetes
+⬜ AWS
+⬜ Open Source
+⬜ Data Structures & Algorithms
+
+Display as beautiful progress cards.
+
+------------------------------------------------
+
+8. GitHub Statistics
+
+GitHub contribution graph placeholder
+
+GitHub stats cards
+
+Most used languages
+
+Recent repositories
+
+------------------------------------------------
+
+9. Testimonials
+
+Placeholder cards for future mentors, supervisors and colleagues.
+
+------------------------------------------------
+
+10. Contact Section
+
+Elegant contact form.
+
+Include:
+
+LinkedIn
+
+GitHub
+
+Email
+
+Location:
+Cameroon
+
+------------------------------------------------
+
+Footer
+
+Simple elegant footer.
+
+Quote:
+
+"Building the future, one line of code at a time."
+
+------------------------------------------------
+
+Animations
+
+Use Framer Motion extensively but elegantly.
+
+Fade in
+
+Slide up
+
+Stagger animations
+
+Hover effects
+
+Animated counters
+
+Smooth page transitions
+
+Micro interactions
+
+------------------------------------------------
+
+SEO
+
+Generate metadata
+
+Open Graph tags
+
+Twitter metadata
+
+Structured data
+
+------------------------------------------------
+
+Performance
+
+Lazy loading
+
+Image optimization
+
+Code splitting
+
+Excellent Lighthouse score
+
+------------------------------------------------
+
+Folder structure
+
+Use best software engineering practices.
+
+Reusable components.
+
+Clean architecture.
+
+Proper TypeScript types.
+
+Custom hooks where appropriate.
+
+No unnecessary code.
+
+------------------------------------------------
+
+Overall feeling:
+
+When someone opens this website, it should feel like the portfolio of a future engineer at Google, Microsoft or Stripe rather than a student portfolio.
