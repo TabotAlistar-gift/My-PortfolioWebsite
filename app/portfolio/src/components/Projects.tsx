@@ -5,24 +5,37 @@ import { Button } from "@/components/ui/button";
 const stagger = {
   hidden: {},
   visible: { transition: { staggerChildren: 0.12 } },
-};
+} as const;
 
 const fadeUp = {
   hidden: { opacity: 0, y: 40 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } },
-};
+} as const;
 
-const projects = [
+interface Project {
+  name: string;
+  logo?: string;
+  description: string;
+  tech: string[];
+  github: string;
+  demo: string;
+  gradient: string;
+  accentColor: string;
+  borderColor: string;
+}
+
+const projects: Project[] = [
   {
     name: "MedWay",
+    logo: "/medway-logo.png",
     description:
-      "An AI-powered medical search engine that helps users retrieve trusted medical information quickly and accurately. Built to reduce misinformation by surfacing verified sources.",
-    tech: ["Next.js", "TypeScript", "Tailwind CSS"],
-    github: "#",
-    demo: "#",
+      "MedWay is an AI-powered medical search engine designed to provide fast, reliable, and structured healthcare information. The platform aggregates data from trusted medical sources and combines it with symptom analysis, disease comparison, interactive study tools and downloadable reports.",
+    tech: ["Next.js", "Node.js", "Prisma", "Llama 3"],
+    github: "https://github.com/Alistar-Gift/MedWay",
+    demo: "https://medway-app.vercel.app/",
     gradient: "from-blue-600/30 via-cyan-600/20 to-teal-600/10",
     accentColor: "text-cyan-400",
-    borderColor: "border-cyan-500/20",
+    borderColor: "border-cyan-900/70",
   },
   {
     name: "Car Fault Diagnosis",
@@ -31,9 +44,9 @@ const projects = [
     tech: ["Flutter", "Firebase", "TensorFlow"],
     github: "#",
     demo: "#",
-    gradient: "from-amber-600/30 via-orange-600/20 to-red-600/10",
-    accentColor: "text-amber-400",
-    borderColor: "border-amber-500/20",
+    gradient: "from-zinc-600/30 via-zinc-700/20 to-zinc-800/10",
+    accentColor: "text-zinc-400",
+    borderColor: "border-zinc-500/20",
   },
   {
     name: "Lost Document Recovery",
@@ -50,7 +63,7 @@ const projects = [
 
 export default function Projects() {
   return (
-    <section id="projects" className="py-28 relative overflow-hidden">
+    <section id="projects" className="py-16 relative overflow-hidden">
       <div className="absolute inset-0 z-0">
         <div className="absolute top-0 right-1/4 w-[600px] h-[600px] bg-primary/5 rounded-full blur-[180px]" />
       </div>
@@ -84,11 +97,19 @@ export default function Projects() {
                 data-testid={`project-card-${project.name.toLowerCase().replace(/\s/g, "-")}`}
               >
                 {/* Thumbnail */}
-                <div className={`relative h-48 bg-gradient-to-br ${project.gradient} flex items-center justify-center overflow-hidden`}>
-                  <div className="absolute inset-0 bg-gradient-to-t from-card/50 to-transparent" />
-                  <span className={`text-5xl font-black ${project.accentColor} opacity-30 select-none`}>
-                    {project.name.slice(0, 2).toUpperCase()}
-                  </span>
+                <div className={`relative h-48 ${project.logo ? 'bg-white' : `bg-gradient-to-br ${project.gradient}`} flex items-center justify-center overflow-hidden`}>
+                  {!project.logo && <div className="absolute inset-0 bg-gradient-to-t from-card/50 to-transparent" />}
+                  {project.logo ? (
+                    <img 
+                      src={project.logo} 
+                      alt={`${project.name} logo`} 
+                      className="h-20 w-auto object-contain z-10 transition-transform duration-500 group-hover:scale-110"
+                    />
+                  ) : (
+                    <span className={`text-5xl font-black ${project.accentColor} opacity-30 select-none`}>
+                      {project.name.slice(0, 2).toUpperCase()}
+                    </span>
+                  )}
                   <div className="absolute bottom-4 left-4">
                     <div className="flex gap-2">
                       {project.tech.map((t) => (

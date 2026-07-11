@@ -14,12 +14,12 @@ import { Mail, MapPin, Send } from "lucide-react";
 const stagger = {
   hidden: {},
   visible: { transition: { staggerChildren: 0.1 } },
-};
+} as const;
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.5, ease: "easeOut" } },
-};
+} as const;
 
 const contactSchema = z.object({
   name: z.string().min(2, "Name must be at least 2 characters"),
@@ -33,21 +33,21 @@ type ContactForm = z.infer<typeof contactSchema>;
 const socials = [
   {
     label: "LinkedIn",
-    href: "#",
+    href: "https://www.linkedin.com/in/tabot-alistar-gift/",
     icon: FaLinkedin,
     color: "#0A66C2",
     hoverClass: "hover:border-blue-500/50 hover:bg-blue-500/5",
   },
   {
     label: "GitHub",
-    href: "#",
+    href: "https://github.com/TabotAlistar-gift",
     icon: SiGithub,
     color: "currentColor",
     hoverClass: "hover:border-foreground/30 hover:bg-foreground/5",
   },
   {
-    label: "Email",
-    href: "mailto:alistar@example.com",
+    label: "alistargift195@gmail.com",
+    href: "mailto:alistargift195@gmail.com",
     icon: Mail,
     color: "currentColor",
     hoverClass: "hover:border-primary/50 hover:bg-primary/5",
@@ -62,17 +62,38 @@ export default function Contact() {
     defaultValues: { name: "", email: "", subject: "", message: "" },
   });
 
-  const onSubmit = (data: ContactForm) => {
-    console.log("Form submitted:", data);
-    toast({
-      title: "Message sent!",
-      description: "Thank you for reaching out. I'll get back to you as soon as possible.",
-    });
-    form.reset();
+  const onSubmit = async (data: ContactForm) => {
+    try {
+      // Free form submission handler
+      const response = await fetch("https://formspree.io/f/mvzepzzw", {
+        method: "POST",
+        headers: {
+          "Accept": "application/json",
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(data),
+      });
+
+      if (response.ok) {
+        toast({
+          title: "Message sent!",
+          description: "Thank you for reaching out. I'll get back to you as soon as possible.",
+        });
+        form.reset();
+      } else {
+        throw new Error("Failed to submit form");
+      }
+    } catch (error) {
+      toast({
+        title: "Error sending message",
+        description: "Please try again later or email me directly at alistargift195@gmail.com.",
+        variant: "destructive",
+      });
+    }
   };
 
   return (
-    <section id="contact" className="py-28 relative overflow-hidden">
+    <section id="contact" className="py-16 relative overflow-hidden">
       <div className="absolute inset-0 z-0">
         <div className="absolute bottom-0 left-1/4 w-[700px] h-[700px] bg-primary/5 rounded-full blur-[200px]" />
       </div>
@@ -108,10 +129,10 @@ export default function Contact() {
                         name="name"
                         render={({ field }) => (
                           <FormItem>
-                            <FormLabel className="text-sm font-medium">Your Name</FormLabel>
+                            <FormLabel className="text-sm font-medium">Enter your Name</FormLabel>
                             <FormControl>
                               <Input
-                                placeholder="Alistar Gift"
+                                placeholder=""
                                 className="rounded-xl bg-secondary/50 border-border/60 focus:border-primary"
                                 data-testid="input-name"
                                 {...field}
@@ -130,7 +151,7 @@ export default function Contact() {
                             <FormControl>
                               <Input
                                 type="email"
-                                placeholder="hello@example.com"
+                                placeholder=""
                                 className="rounded-xl bg-secondary/50 border-border/60 focus:border-primary"
                                 data-testid="input-email"
                                 {...field}
@@ -150,7 +171,7 @@ export default function Contact() {
                           <FormLabel className="text-sm font-medium">Subject</FormLabel>
                           <FormControl>
                             <Input
-                              placeholder="Project Collaboration / Job Opportunity / Say Hi"
+                              placeholder="What's on your mind?"
                               className="rounded-xl bg-secondary/50 border-border/60 focus:border-primary"
                               data-testid="input-subject"
                               {...field}
@@ -206,7 +227,7 @@ export default function Contact() {
                 <div>
                   <p className="text-xs font-semibold text-muted-foreground uppercase tracking-wider mb-0.5">Location</p>
                   <p className="font-bold text-foreground">📍 Cameroon</p>
-                  <p className="text-sm text-muted-foreground">Open to remote opportunities</p>
+                  <p className="text-sm text-muted-foreground">Open to opportunities</p>
                 </div>
               </motion.div>
 
@@ -246,7 +267,7 @@ export default function Contact() {
                   <span className="text-xs font-semibold text-primary uppercase tracking-wider">Available for opportunities</span>
                 </div>
                 <p className="text-sm text-muted-foreground">
-                  Open to internships, collaborations, and junior positions in software engineering.
+                  Open to work opportunities and collaborations.
                 </p>
               </motion.div>
             </motion.div>

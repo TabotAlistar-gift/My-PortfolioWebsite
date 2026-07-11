@@ -10,12 +10,12 @@ import { Brain, MessageSquare, BookOpen, Users } from "lucide-react";
 const stagger = {
   hidden: {},
   visible: { transition: { staggerChildren: 0.08 } },
-};
+} as const;
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.5, ease: "easeOut" } },
-};
+} as const;
 
 const categories = [
   {
@@ -60,9 +60,9 @@ const categories = [
   },
   {
     title: "Soft Skills",
-    color: "from-amber-500/10 to-yellow-500/5",
-    borderColor: "border-amber-500/20",
-    accentColor: "text-amber-400",
+    color: "from-zinc-500/10 to-zinc-500/5",
+    borderColor: "border-zinc-500/20",
+    accentColor: "text-zinc-400",
     softSkills: [
       { name: "Problem Solving", Icon: Brain },
       { name: "Communication", Icon: MessageSquare },
@@ -74,7 +74,7 @@ const categories = [
 
 export default function Skills() {
   return (
-    <section id="skills" className="py-28 relative overflow-hidden">
+    <section id="skills" className="py-16 relative overflow-hidden">
       <div className="absolute inset-0 z-0">
         <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-primary/5 rounded-full blur-[150px]" />
       </div>

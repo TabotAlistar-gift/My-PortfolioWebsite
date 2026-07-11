@@ -8,14 +8,13 @@ const navLinks = [
   { name: "Skills", href: "#skills" },
   { name: "Projects", href: "#projects" },
   { name: "Experience", href: "#experience" },
-  { name: "Journey", href: "#journey" },
   { name: "Contact", href: "#contact" },
 ];
 
 const socials = [
-  { icon: FaLinkedin, href: "#", label: "LinkedIn" },
-  { icon: SiGithub, href: "#", label: "GitHub" },
-  { icon: Mail, href: "mailto:alistar@example.com", label: "Email" },
+  { icon: FaLinkedin, href: "https://www.linkedin.com/in/tabot-alistar-gift/", label: "LinkedIn" },
+  { icon: SiGithub, href: "https://github.com/TabotAlistar-gift", label: "GitHub" },
+  { icon: Mail, href: "mailto:alistargift195@gmail.com", label: "Email" },
 ];
 
 function scrollTo(href: string) {

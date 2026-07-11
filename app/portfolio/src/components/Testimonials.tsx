@@ -4,12 +4,12 @@ import { Quote } from "lucide-react";
 const stagger = {
   hidden: {},
   visible: { transition: { staggerChildren: 0.12 } },
-};
+} as const;
 
 const fadeUp = {
   hidden: { opacity: 0, y: 40 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } },
-};
+} as const;
 
 const testimonials = [
   {
@@ -43,7 +43,7 @@ const testimonials = [
 
 export default function Testimonials() {
   return (
-    <section id="testimonials" className="py-28 relative overflow-hidden bg-secondary/20">
+    <section id="testimonials" className="py-16 relative overflow-hidden bg-secondary/20">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <motion.div
           initial="hidden"

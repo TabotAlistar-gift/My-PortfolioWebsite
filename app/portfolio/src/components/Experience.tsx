@@ -4,44 +4,44 @@ import { Briefcase, Code2, Trophy, Heart } from "lucide-react";
 const stagger = {
   hidden: {},
   visible: { transition: { staggerChildren: 0.15 } },
-};
+} as const;
 
 const fadeUp = {
   hidden: { opacity: 0, y: 40 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } },
-};
+} as const;
 
 const fadeLeft = {
   hidden: { opacity: 0, x: -30 },
   visible: { opacity: 1, x: 0, transition: { duration: 0.6, ease: "easeOut" } },
-};
+} as const;
 
 const fadeRight = {
   hidden: { opacity: 0, x: 30 },
   visible: { opacity: 1, x: 0, transition: { duration: 0.6, ease: "easeOut" } },
-};
+} as const;
 
 const experiences = [
   {
     type: "Internship",
     icon: Briefcase,
     title: "Software Engineering Intern",
-    company: "Company Name",
-    period: "2024",
-    location: "Remote",
+    company: "Tangento Group LTD",
+    period: "August 2025 - December 2025",
+    location: "On-site",
     description:
       "Contributed to frontend development using React and TypeScript. Collaborated with senior engineers on building scalable UI components and improving code quality. Participated in daily standups and code reviews.",
     skills: ["React", "TypeScript", "REST APIs", "Git"],
-    color: "from-blue-500/10 to-transparent",
+    color: "from-blue-500/50 to-transparent",
     accentColor: "text-blue-400",
   },
   {
-    type: "Personal Projects",
+    type: "Employee",
     icon: Code2,
-    title: "Full-Stack Developer (Self-directed)",
-    company: "Independent",
-    period: "2023 – Present",
-    location: "Remote",
+    title: "Frontend Developer",
+    company: "Tangento Group LTD",
+    period: "2025 – Present",
+    location: "On-site",
     description:
       "Built and shipped multiple full-stack applications including an AI-powered medical search engine, a car fault diagnosis mobile app, and a lost document recovery platform. Learned by doing — every project taught a new pattern.",
     skills: ["Next.js", "Express.js", "PostgreSQL", "Prisma", "Flutter"],
@@ -52,11 +52,11 @@ const experiences = [
     type: "Leadership",
     icon: Trophy,
     title: "Tech Community Lead",
-    company: "University Tech Club",
+    company: "University course project Lead",
     period: "2023",
     location: "On-campus",
     description:
-      "Led a community of student developers, organized workshops and hackathons, and mentored peers in web development fundamentals. Grew the club's active membership by fostering a culture of learning and collaboration.",
+      "Led a group of student developers, and mentored peers in web development fundamentals. Grew the club's active membership by fostering a culture of learning and collaboration.",
     skills: ["Leadership", "Event Planning", "Mentorship", "Community Building"],
     color: "from-violet-500/10 to-transparent",
     accentColor: "text-violet-400",
@@ -78,7 +78,7 @@ const experiences = [
 
 export default function Experience() {
   return (
-    <section id="experience" className="py-28 relative overflow-hidden bg-secondary/20">
+    <section id="experience" className="py-16 relative overflow-hidden bg-secondary/20">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <motion.div
           initial="hidden"

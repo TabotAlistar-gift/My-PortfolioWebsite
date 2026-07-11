@@ -4,25 +4,55 @@ import { CheckCircle } from "lucide-react";
 const fadeUp = {
   hidden: { opacity: 0, y: 40 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } },
-};
+} as const;
 
 const stagger = {
   hidden: {},
   visible: { transition: { staggerChildren: 0.15 } },
-};
+} as const;
 
 const timelineItems = [
-  { year: "2022", title: "Started Coding Journey", desc: "Discovered programming and fell in love with the craft of building things.", done: true },
-  { year: "2023", title: "JavaScript Deep Dive", desc: "Mastered JS fundamentals — execution context, closures, event loop, asynchronous patterns.", done: true },
-  { year: "2023", title: "Node.js & Express.js", desc: "Built RESTful APIs and learned server-side development from the ground up.", done: true },
-  { year: "2024", title: "Next.js & Full-Stack", desc: "Shipped full-stack applications with Next.js, Prisma, and PostgreSQL.", done: true },
-  { year: "2024", title: "AI-Powered Projects", desc: "Integrated AI into real products — MedWay, Car Fault Diagnosis App.", done: true },
-  { year: "2025+", title: "System Design & Cloud", desc: "Currently learning Docker, Kubernetes, AWS, and distributed systems.", done: false },
+  {
+    year: "2022",
+    title: "Discovered Software Engineering",
+    desc: "Began my programming journey by learning the fundamentals of coding and developing a passion for solving real-world problems through technology.",
+    done: true,
+  },
+  {
+    year: "2023",
+    title: "Built My Programming Foundation",
+    desc: "Developed a strong understanding of JavaScript, data structures, algorithms, execution context, asynchronous programming, and software engineering principles.",
+    done: true,
+  },
+  {
+    year: "2024",
+    title: "Became a Full-Stack Developer",
+    desc: "Started building scalable web applications with React, Next.js, Node.js, Express.js, Prisma ORM, and PostgreSQL while mastering modern development workflows.",
+    done: true,
+  },
+  {
+    year: "2025",
+    title: "Built AI-Powered Applications",
+    desc: "Designed and developed intelligent software including MedWay, an AI medical search engine, and other AI-powered solutions focused on solving practical problems.",
+    done: true,
+  },
+  {
+    year: "2026",
+    title: "Industry Experience & Product Development",
+    desc: "Worked on production fintech applications during my internship while building Blueprint, an AI-powered Career Intelligence Platform for software engineers.",
+    done: true,
+  },
+  {
+    year: "2027+",
+    title: "Engineering at Scale",
+    desc: "Expanding into cloud computing, distributed systems, DevOps, Docker, Kubernetes, AWS, CI/CD, and open-source contributions while pursuing senior-level software engineering expertise.",
+    done: false,
+  },
 ];
 
 export default function About() {
   return (
-    <section id="about" className="py-28 relative overflow-hidden">
+    <section id="about" className="py-16 relative overflow-hidden">
       <div className="absolute inset-0 z-0">
         <div className="absolute top-1/2 right-0 w-[600px] h-[600px] bg-primary/5 rounded-full blur-[150px]" />
       </div>
@@ -38,18 +68,21 @@ export default function About() {
           <motion.div variants={fadeUp} className="max-w-3xl">
             <p className="text-primary text-sm font-semibold tracking-[0.2em] uppercase mb-4">About Me</p>
             <h2 className="text-4xl md:text-5xl font-black tracking-tight mb-8">
-              More than code —<br />
-              <span className="text-muted-foreground font-light italic">a pursuit of mastery.</span>
+              More than code,<br />
+              <span className="text-muted-foreground font-light italic">my pursuit of mastery.</span>
             </h2>
           </motion.div>
 
           <div className="grid lg:grid-cols-2 gap-16 items-start">
             <motion.div variants={stagger} className="space-y-6">
               {[
-                "I believe software engineering is more than writing code. It's about understanding systems, thinking in layers, and building things that matter to real people.",
-                "I enjoy going deep — not just using a tool, but understanding how it works under the hood. When I learn Node.js, I don't just learn the API; I learn the event loop. When I learn Next.js, I trace how the server renders before the client hydrates.",
-                "Currently, I'm mastering JavaScript, Next.js, Express.js, Prisma, and PostgreSQL. I document my learning journey continuously — turning confusion into clarity, one concept at a time.",
-                "My long-term goal is to become a world-class software engineer who builds products that solve meaningful problems at scale. Not just someone who ships code — but someone who ships impact.",
+                "I believe great software isn't defined by the amount of code written, but by the problems it solves. That's why I focus on building applications that are reliable, intuitive, and designed with users in mind.",
+
+                   "I'm naturally curious about how technology works beneath the surface. Beyond learning frameworks, I enjoy understanding the systems, architecture, and engineering decisions that make modern applications scalable and maintainable.",
+
+                      "I primarily work with Next.js, TypeScript, Express.js, Prisma, and PostgreSQL, building full-stack applications while continuously strengthening my knowledge of backend engineering, system design, and cloud technologies.",
+
+                         "My ambition is to grow into an engineer capable of building products that make a meaningful impact, contribute to the developer community, and solve real-world challenges through thoughtful software engineering."
               ].map((text, i) => (
                 <motion.p
                   key={i}

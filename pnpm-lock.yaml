@@ -142,7 +142,7 @@ importers:
         specifier: ~5.9.3
         version: 5.9.3
 
-  artifacts/api-server:
+  app/api-server:
     dependencies:
       '@workspace/api-zod':
         specifier: workspace:*
@@ -194,7 +194,7 @@ importers:
         specifier: 3.1.0
         version: 3.1.0
 
-  artifacts/portfolio:
+  app/portfolio:
     devDependencies:
       '@hookform/resolvers':
         specifier: ^3.10.0
