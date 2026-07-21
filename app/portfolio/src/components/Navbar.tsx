@@ -59,8 +59,8 @@ export default function Navbar() {
       className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border/40"
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-8 h-20 flex items-center justify-between">
-        <div className="flex-shrink-0 font-bold text-2xl tracking-tighter cursor-pointer" onClick={() => scrollTo("#hero")}>
-          <span className="text-primary">A</span>G
+        <div className="flex-shrink-0 cursor-pointer" onClick={() => scrollTo("#hero")}>
+          <img src="/favicon-pic.jfif" alt="AG Logo" className="h-10 w-10 rounded-full object-cover border-2 border-primary/20" />
         </div>
 
         {/* Desktop Nav */}

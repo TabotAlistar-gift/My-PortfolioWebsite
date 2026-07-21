@@ -78,11 +78,8 @@ export default function About() {
               {[
                 "I believe great software isn't defined by the amount of code written, but by the problems it solves. That's why I focus on building applications that are reliable, intuitive, and designed with users in mind.",
 
-                   "I'm naturally curious about how technology works beneath the surface. Beyond learning frameworks, I enjoy understanding the systems, architecture, and engineering decisions that make modern applications scalable and maintainable.",
 
-                      "I primarily work with Next.js, TypeScript, Express.js, Prisma, and PostgreSQL, building full-stack applications while continuously strengthening my knowledge of backend engineering, system design, and cloud technologies.",
 
-                         "My ambition is to grow into an engineer capable of building products that make a meaningful impact, contribute to the developer community, and solve real-world challenges through thoughtful software engineering."
               ].map((text, i) => (
                 <motion.p
                   key={i}

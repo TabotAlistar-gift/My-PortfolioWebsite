@@ -64,13 +64,13 @@ const experiences = [
   {
     type: "Volunteer",
     icon: Heart,
-    title: "Code Mentor",
-    company: "Youth Tech Initiative",
-    period: "2024",
-    location: "Cameroon",
+    title: "Trainee",
+    company: "Creative Cameroon",
+    period: "2026",
+    location: "Buea, Cameroon",
     description:
       "Volunteered as a programming mentor for young students aged 14–18, introducing them to web development fundamentals. Helped students build their first websites and inspired a new generation of builders.",
-    skills: ["Teaching", "HTML", "CSS", "JavaScript", "Patience"],
+    skills: ["Public-Speaking", "Fashion", "Modelling", "Digital media"],
     color: "from-rose-500/10 to-transparent",
     accentColor: "text-rose-400",
   },

@@ -53,16 +53,15 @@ export default function Hero() {
             </motion.div>
 
             <motion.p variants={itemVariants} className="text-base md:text-lg text-muted-foreground max-w-2xl font-medium leading-relaxed">
-              I am Software Engineer passionate about building scalable Web and Fullstack applications with JavaScript, Next.js, Express.js, Prisma and PostgreSQL.
+              Engineering ideas into impact.
             </motion.p>
 
             <motion.p variants={itemVariants} className="text-base text-muted-foreground max-w-lg leading-relaxed">
-              Passionate about software engineering, solving meaningful problems, and continuously improving to become a world-class engineer.
-            </motion.p>
+I believe the best software solves meaningful problems. As a Software Engineer, I'm passionate about creating thoughtful products, tackling complex challenges, and continuously growing through every project I build.            </motion.p>
 
             <motion.div variants={itemVariants} className="flex flex-wrap gap-4 pt-4">
-              <Button 
-                size="lg" 
+              <Button
+                size="lg"
                 className="rounded-full bg-primary text-primary-foreground hover:bg-primary/90 font-semibold px-8"
                 onClick={() => {
                   const el = document.getElementById("projects");
@@ -71,9 +70,9 @@ export default function Hero() {
               >
                 View Projects <ArrowRight className="ml-2 h-4 w-4" />
               </Button>
-              <Button 
-                size="lg" 
-                variant="outline" 
+              <Button
+                size="lg"
+                variant="outline"
                 className="rounded-full font-semibold px-8 border-border"
                 onClick={() => {
                   const el = document.getElementById("contact");
@@ -82,13 +81,13 @@ export default function Hero() {
               >
                 <Mail className="mr-2 h-4 w-4" /> Contact Me
               </Button>
-              <Button 
-                size="lg" 
-                variant="ghost" 
+              <Button
+                size="lg"
+                variant="ghost"
                 className="rounded-full font-medium px-6 hover:bg-secondary/50"
                 asChild
               >
-                <a href="#" target="_blank" rel="noopener noreferrer">
+                <a href="/Tabot Alistar Resume.pdf">
                   <Download className="mr-2 h-4 w-4" /> Resume
                 </a>
               </Button>
@@ -99,9 +98,9 @@ export default function Hero() {
             <div className="relative w-72 h-96 md:w-80 md:h-[28rem] rounded-3xl overflow-hidden border border-border/50 bg-card/30 backdrop-blur-sm shadow-2xl flex items-center justify-center group">
               <div className="absolute inset-0 bg-gradient-to-br from-primary/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10 pointer-events-none" />
               {imageIndex < imageSources.length ? (
-                <img 
-                  src={imageSources[imageIndex]} 
-                  alt="Alistar Gift" 
+                <img
+                  src={imageSources[imageIndex]}
+                  alt="Alistar Gift"
                   className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
                   onError={() => setImageIndex((prev) => prev + 1)}
                 />
