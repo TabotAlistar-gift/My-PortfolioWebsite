@@ -51,7 +51,7 @@ const experiences = [
   {
     type: "Leadership",
     icon: Trophy,
-    title: "Tech Community Lead",
+    title: "Tech Project Lead",
     company: "University course project Lead",
     period: "2023",
     location: "On-campus",

@@ -78,8 +78,8 @@ export default function About() {
               {[
                 "I believe great software isn't defined by the amount of code written, but by the problems it solves. That's why I focus on building applications that are reliable, intuitive, and designed with users in mind.",
 
-
-
+             "As I continue to grow in my career, my focus remains the same: to build technology that creates lasting value and contributes positively to the people and communities it serves.",
+              "That's the mindset I bring to software engineering. I enjoy transforming ideas into reliable digital experiences through thoughtful design, strong engineering principles, and a commitment to continuous improvement."
               ].map((text, i) => (
                 <motion.p
                   key={i}
