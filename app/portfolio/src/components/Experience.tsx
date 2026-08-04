@@ -43,8 +43,8 @@ const experiences = [
     period: "2025 – Present",
     location: "On-site",
     description:
-      "Built and shipped multiple full-stack applications including an AI-powered medical search engine, a car fault diagnosis mobile app, and a lost document recovery platform. Learned by doing — every project taught a new pattern.",
-    skills: ["Next.js", "Express.js", "PostgreSQL", "Prisma", "Flutter"],
+      "Designed and developed responsive, user-centric web applications, collaborating across the development lifecycle to deliver scalable, high-performance solutions while continuously improving frontend architecture, usability, and code quality.",
+    skills: ["Next.js", "Express.js", "PostgreSQL", "Prisma", "Vite"],
     color: "from-primary/10 to-transparent",
     accentColor: "text-primary",
   },
@@ -57,7 +57,7 @@ const experiences = [
     location: "On-campus",
     description:
       "Led a group of student developers, and mentored peers in web development fundamentals. Grew the club's active membership by fostering a culture of learning and collaboration.",
-    skills: ["Leadership", "Event Planning", "Mentorship", "Community Building"],
+    skills: ["Leadership", "Collabration", "Mentorship", "Community Building"],
     color: "from-violet-500/10 to-transparent",
     accentColor: "text-violet-400",
   },
@@ -69,7 +69,7 @@ const experiences = [
     period: "2026",
     location: "Buea, Cameroon",
     description:
-      "Volunteered as a programming mentor for young students aged 14–18, introducing them to web development fundamentals. Helped students build their first websites and inspired a new generation of builders.",
+      "Participating in an intensive leadership and personal development program, strengthening skills in public speaking, entrepreneurship, branding, content creation, communication, teamwork, and professional development through hands-on training, collaborative projects, and community engagement.",
     skills: ["Public-Speaking", "Fashion", "Modelling", "Digital media"],
     color: "from-rose-500/10 to-transparent",
     accentColor: "text-rose-400",

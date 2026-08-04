@@ -87,7 +87,7 @@ I believe the best software solves meaningful problems. As a Software Engineer, 
                 className="rounded-full font-medium px-6 hover:bg-secondary/50"
                 asChild
               >
-                <a href="/Tabot Alistar Resume.pdf">
+                <a href="/TABOT ALISTAR GIFT RESUME.pdf">
                   <Download className="mr-2 h-4 w-4" /> Resume
                 </a>
               </Button>

@@ -36,10 +36,10 @@ export default function Footer() {
           {/* Brand */}
           <div className="space-y-4">
             <div className="text-2xl font-black tracking-tighter">
-              <span className="text-primary">A</span>G
+              <span className="text-primary">Alistar</span>Gift
             </div>
             <p className="text-muted-foreground text-sm leading-relaxed max-w-xs">
-              Aspiring Software Engineer from Cameroon, building scalable web applications and learning deeply every day.
+              Software Engineer from Cameroon, building scalable  applications and solving real-world problems.
             </p>
             <div className="flex gap-3">
               {socials.map(({ icon: IconComp, href, label }) => (
@@ -79,7 +79,7 @@ export default function Footer() {
           <div className="space-y-4">
             <p className="text-xs font-semibold text-muted-foreground uppercase tracking-[0.15em]">Philosophy</p>
             <blockquote className="text-primary text-lg font-medium italic leading-relaxed">
-              "Building the future, one line of code at a time."
+              "Using technology to solve real problems and create lasting impact."
             </blockquote>
             <p className="text-xs text-muted-foreground">— Alistar Gift</p>
           </div>
@@ -91,7 +91,7 @@ export default function Footer() {
             © 2025 Alistar Gift. All rights reserved.
           </p>
           <p className="text-xs text-muted-foreground/60">
-            Designed and built with passion — no templates, all craft.
+            Designed and built with passion
           </p>
         </div>
       </div>

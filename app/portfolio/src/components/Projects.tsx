@@ -22,6 +22,7 @@ interface Project {
   gradient: string;
   accentColor: string;
   borderColor: string;
+  badge?: string;
 }
 
 const projects: Project[] = [
@@ -31,33 +32,44 @@ const projects: Project[] = [
     description:
       "MedWay is an AI-powered medical search engine designed to provide fast, reliable, and structured healthcare information. The platform aggregates data from trusted medical sources and combines it with symptom analysis, disease comparison, interactive study tools and downloadable reports.",
     tech: ["Next.js", "Node.js", "Prisma", "Llama 3"],
-    github: "https://github.com/Alistar-Gift/MedWay",
     demo: "https://medway-app.vercel.app/",
     gradient: "from-blue-600/30 via-cyan-600/20 to-teal-600/10",
     accentColor: "text-cyan-400",
     borderColor: "border-cyan-900/70",
   },
   {
-    name: "Car Fault Diagnosis",
+    name: "GIFORA",
+    logo: "/GIFORA logo.png",
     description:
-      "AI-powered mobile application that identifies vehicle faults using dashboard warning lights and engine sound analysis. Designed for everyday drivers to understand their car before visiting a mechanic.",
+    "GIFORA is a luxury lifestyle brand where timeless craftsmanship meets modern elegance. We create fashion, beauty, and lifestyle experiences that empower women to live confidently, express themselves authentically, and embrace luxury every day.",   
     tech: ["Flutter", "Firebase", "TensorFlow"],
-    github: "#",
-    demo: "#",
+    demo: "https://gifora-webapp-5atj.vercel.app/",
     gradient: "from-zinc-600/30 via-zinc-700/20 to-zinc-800/10",
     accentColor: "text-zinc-400",
     borderColor: "border-zinc-500/20",
   },
   {
     name: "Lost Document Recovery",
+    logo: "/LDRMS logo.png",
     description:
       "Platform connecting people who lose important documents with those who find them. Uses smart matching and verified reporting to reunite documents with their rightful owners.",
     tech: ["Next.js", "Express.js", "PostgreSQL"],
-    github: "#",
     demo: "#",
     gradient: "from-purple-600/30 via-violet-600/20 to-indigo-600/10",
     accentColor: "text-violet-400",
     borderColor: "border-violet-500/20",
+  },
+  {
+    name: "Blueprint",
+    logo: "/Blueprint logo.png",
+    description:
+      "Blueprint is an AI-powered career companion designed for software engineers to track their growth, organize achievements, prepare for opportunities, and accelerate their professional journey through intelligent insights and developer-focused tools.",
+    tech: ["React", "TypeScript", "Tailwind CSS"],
+    demo: "#",
+    gradient: "from-blue-600/30 via-blue-500/20 to-blue-400/10",
+    accentColor: "text-blue-400",
+    borderColor: "border-blue-500/20",
+    badge: "Coming Soon",
   },
 ];
 
@@ -123,21 +135,18 @@ export default function Projects() {
 
                 {/* Content */}
                 <div className="flex flex-col flex-1 p-6 space-y-4">
-                  <h3 className="font-bold text-xl text-foreground">{project.name}</h3>
+                  <div className="flex items-center justify-between gap-4">
+                    <h3 className="font-bold text-xl text-foreground">{project.name}</h3>
+                    {project.badge && (
+                      <span className="px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider rounded-full bg-primary/10 text-primary border border-primary/20 shrink-0">
+                        {project.badge}
+                      </span>
+                    )}
+                  </div>
                   <p className="text-muted-foreground text-sm leading-relaxed flex-1">{project.description}</p>
 
                   <div className="flex gap-3 pt-2">
-                    <Button
-                      variant="outline"
-                      size="sm"
-                      className="flex-1 rounded-xl border-border/60 text-sm"
-                      asChild
-                      data-testid={`project-github-${project.name.toLowerCase().replace(/\s/g, "-")}`}
-                    >
-                      <a href={project.github} target="_blank" rel="noopener noreferrer">
-                        <Github className="mr-2 h-4 w-4" /> GitHub
-                      </a>
-                    </Button>
+                    
                     <Button
                       size="sm"
                       className="flex-1 rounded-xl bg-primary text-primary-foreground text-sm"
