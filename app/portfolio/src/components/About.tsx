@@ -76,10 +76,9 @@ export default function About() {
           <div className="grid lg:grid-cols-2 gap-16 items-start">
             <motion.div variants={stagger} className="space-y-6">
               {[
-                "I believe great software isn't defined by the amount of code written, but by the problems it solves. That's why I focus on building applications that are reliable, intuitive, and designed with users in mind.",
-
-             "As I continue to grow in my career, my focus remains the same: to build technology that creates lasting value and contributes positively to the people and communities it serves.",
-              "That's the mindset I bring to software engineering. I enjoy transforming ideas into reliable digital experiences through thoughtful design, strong engineering principles, and a commitment to continuous improvement."
+                "I am a Software Engineer driven by a passion for crafting intuitive, reliable digital products that solve real-world problems. For me, software engineering goes beyond writing code -it's about understanding human needs, designing thoughtful systems, and bringing impactful ideas to life.",
+                "As I continue to grow in my career, my focus remains steadfast: to build technology that creates lasting value and contributes positively to the people and communities it serves.",
+                "I enjoy transforming ideas into high-performance digital experiences through strong engineering principles, clean architecture, and an unyielding commitment to continuous self-improvement."
               ].map((text, i) => (
                 <motion.p
                   key={i}
