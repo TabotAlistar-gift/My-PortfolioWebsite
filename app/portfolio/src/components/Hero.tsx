@@ -1,11 +1,13 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
+import { useLocation } from "wouter";
 import { ArrowRight, Download, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export default function Hero() {
   const imageSources = ["/portfolio-pic.jpg", "/profile.jpg", "/profile.jpg.jpg", "/IMG_7919.jpg"];
   const [imageIndex, setImageIndex] = useState(0);
+  const [, setLocation] = useLocation();
 
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -64,8 +66,8 @@ I believe the best software solves meaningful problems. As a Software Engineer, 
                 size="lg"
                 className="rounded-full bg-primary text-primary-foreground hover:bg-primary/90 font-semibold px-8"
                 onClick={() => {
-                  const el = document.getElementById("projects");
-                  if (el) window.scrollTo({ top: el.offsetTop - 80, behavior: "smooth" });
+                  setLocation("/projects");
+                  window.scrollTo({ top: 0, behavior: "smooth" });
                 }}
               >
                 View Projects <ArrowRight className="ml-2 h-4 w-4" />
@@ -75,8 +77,8 @@ I believe the best software solves meaningful problems. As a Software Engineer, 
                 variant="outline"
                 className="rounded-full font-semibold px-8 border-border"
                 onClick={() => {
-                  const el = document.getElementById("contact");
-                  if (el) window.scrollTo({ top: el.offsetTop - 80, behavior: "smooth" });
+                  setLocation("/contact");
+                  window.scrollTo({ top: 0, behavior: "smooth" });
                 }}
               >
                 <Mail className="mr-2 h-4 w-4" /> Contact Me

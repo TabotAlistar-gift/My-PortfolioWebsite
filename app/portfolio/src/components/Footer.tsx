@@ -1,14 +1,15 @@
 import { motion } from "framer-motion";
+import { useLocation } from "wouter";
 import { SiGithub } from "react-icons/si";
 import { FaLinkedin } from "react-icons/fa";
 import { Mail } from "lucide-react";
 
 const navLinks = [
-  { name: "About", href: "#about" },
-  { name: "Skills", href: "#skills" },
-  { name: "Projects", href: "#projects" },
-  { name: "Experience", href: "#experience" },
-  { name: "Contact", href: "#contact" },
+  { name: "About", href: "/about" },
+  { name: "Skills", href: "/skills" },
+  { name: "Projects", href: "/projects" },
+  { name: "Experience", href: "/experience" },
+  { name: "Contact", href: "/contact" },
 ];
 
 const socials = [
@@ -17,14 +18,14 @@ const socials = [
   { icon: Mail, href: "mailto:alistargift195@gmail.com", label: "Email" },
 ];
 
-function scrollTo(href: string) {
-  const element = document.getElementById(href.substring(1));
-  if (element) {
-    window.scrollTo({ top: element.offsetTop - 80, behavior: "smooth" });
-  }
-}
-
 export default function Footer() {
+  const [, setLocation] = useLocation();
+
+  const navigateTo = (href: string) => {
+    setLocation(href);
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
   return (
     <footer className="relative border-t border-border/40 bg-background overflow-hidden">
       <div className="absolute inset-0 z-0">
@@ -39,7 +40,7 @@ export default function Footer() {
               <span className="text-primary">Alistar</span>Gift
             </div>
             <p className="text-muted-foreground text-sm leading-relaxed max-w-xs">
-              Software Engineer from Cameroon, building scalable  applications and solving real-world problems.
+              Software Engineer from Cameroon, building scalable applications and solving real-world problems.
             </p>
             <div className="flex gap-3">
               {socials.map(({ icon: IconComp, href, label }) => (
@@ -66,7 +67,7 @@ export default function Footer() {
               {navLinks.map((link) => (
                 <button
                   key={link.name}
-                  onClick={() => scrollTo(link.href)}
+                  onClick={() => navigateTo(link.href)}
                   className="text-left text-sm text-muted-foreground hover:text-primary transition-colors"
                 >
                   {link.name}
@@ -88,7 +89,7 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="pt-8 border-t border-border/40 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-sm text-muted-foreground">
-            © 2025 Alistar Gift. All rights reserved.
+            © 2026 Alistar Gift. All rights reserved.
           </p>
           <p className="text-xs text-muted-foreground/60">
             Designed and built with passion

@@ -17,7 +17,7 @@ interface Project {
   logo?: string;
   description: string;
   tech: string[];
-  github: string;
+  github?: string;
   demo: string;
   gradient: string;
   accentColor: string;
@@ -42,7 +42,7 @@ const projects: Project[] = [
     logo: "/GIFORA logo.png",
     description:
     "GIFORA is a luxury lifestyle brand where timeless craftsmanship meets modern elegance. We create fashion, beauty, and lifestyle experiences that empower women to live confidently, express themselves authentically, and embrace luxury every day.",   
-    tech: ["Flutter", "Firebase", "TensorFlow"],
+    tech: ["Next.js", "Node.js", "Prisma", "Llama 3"],
     demo: "https://gifora-webapp-5atj.vercel.app/",
     gradient: "from-zinc-600/30 via-zinc-700/20 to-zinc-800/10",
     accentColor: "text-zinc-400",
@@ -146,17 +146,28 @@ export default function Projects() {
                   <p className="text-muted-foreground text-sm leading-relaxed flex-1">{project.description}</p>
 
                   <div className="flex gap-3 pt-2">
-                    
-                    <Button
-                      size="sm"
-                      className="flex-1 rounded-xl bg-primary text-primary-foreground text-sm"
-                      asChild
-                      data-testid={`project-demo-${project.name.toLowerCase().replace(/\s/g, "-")}`}
-                    >
-                      <a href={project.demo} target="_blank" rel="noopener noreferrer">
-                        <ExternalLink className="mr-2 h-4 w-4" /> Live Demo
-                      </a>
-                    </Button>
+                    {project.demo && project.demo !== "#" ? (
+                      <Button
+                        size="sm"
+                        className="flex-1 rounded-xl bg-primary text-primary-foreground text-sm"
+                        asChild
+                        data-testid={`project-demo-${project.name.toLowerCase().replace(/\s/g, "-")}`}
+                      >
+                        <a href={project.demo} target="_blank" rel="noopener noreferrer">
+                          <ExternalLink className="mr-2 h-4 w-4" /> Live Demo
+                        </a>
+                      </Button>
+                    ) : (
+                      <Button
+                        size="sm"
+                        variant="outline"
+                        disabled
+                        className="flex-1 rounded-xl text-sm opacity-60 cursor-not-allowed"
+                        data-testid={`project-demo-${project.name.toLowerCase().replace(/\s/g, "-")}`}
+                      >
+                        <ExternalLink className="mr-2 h-4 w-4" /> Demo Coming Soon
+                      </Button>
+                    )}
                   </div>
                 </div>
               </motion.div>
